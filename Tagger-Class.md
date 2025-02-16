@@ -6,7 +6,7 @@ The "bread and butter" of Neato Tags. It is a monobehaviour component that you a
 
 >[!TIP]
 >You do not need to GetComponent\<Tagger\> to get access to these functions. You can use the extension methods for GameObjects to bypass this.
->Check out NeatoTagExtensions.cs
+>Check out [NeatoTagExtensions.cs](https://github.com/KingRecycle/NeatoTags/wiki/NeatoTagExtensions-Class)
 
 ### Properties
 - List\<NeatoTag\> **GetTags** {get, set}
