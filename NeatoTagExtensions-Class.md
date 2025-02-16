@@ -1,3 +1,4 @@
+## Neato Tags Extension Methods
 Provides extension methods for GameObjects to more easily call query functions, as long as the GameObject has a Tagger component.
 
 #### Functions
